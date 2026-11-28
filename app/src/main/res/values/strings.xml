@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">WAE: Signal Zero</string>
+    <string name="simulated_evidence_badge">SIMULATED EVIDENCE</string>
+    <string name="simulated_disclaimer">All systems, domains, IPs, logs, and files are 100% simulated training data.</string>
+    <string name="cd_wae_avatar">WAE system guide avatar</string>
+    <string name="cd_player_avatar">Player custom avatar</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_close">Close</string>
+</resources>

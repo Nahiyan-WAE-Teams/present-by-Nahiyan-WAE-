@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="void_navy">#080D18</color>
+    <color name="deep_slate">#111B2B</color>
+    <color name="signal_cyan">#39D5E5</color>
+    <color name="signal_violet">#9B7BFF</color>
+</resources>

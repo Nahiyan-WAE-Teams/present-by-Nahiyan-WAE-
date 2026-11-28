@@ -1,0 +1,6 @@
+{
+  "name": "WAE: Signal Zero",
+  "description": "An offline cybersecurity and digital forensics investigation game presented as a fictional secure messenger with WAE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
